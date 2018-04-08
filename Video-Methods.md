@@ -27,3 +27,31 @@ _wait_ - Whether you want to wait for the video file to end
 `playVideo("Videos/SomeVideos/talkingDog.mp4", true);`
 
 ***
+
+### showCategoryVideo(String type)
+Plays a video file of a certain type.
+
+**Parameters:**
+
+_type_ - The [type](https://github.com/GodDragoner/TeaseAIJava/wiki/Media-Types) you want the video to belong to 
+
+**Example:**
+
+`showCategoryVideo("BLOWJOB");`
+
+***
+
+### showCategoryVideo(String type, int secondsToWait)
+Plays a video file of a certain type and waits for x seconds.
+
+**Parameters:**
+
+_type_ - The [type](https://github.com/GodDragoner/TeaseAIJava/wiki/Media-Types) you want the video to belong to 
+
+_secondsToWait_ - The amount of seconds you want to wait before continuing
+
+**Example:**
+
+`showCategoryVideo("BLOWJOB", 5);`
+
+***
