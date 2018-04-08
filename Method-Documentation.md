@@ -17,6 +17,9 @@ checkVar, getDate, getVariable
 `}`
 
 
+***
+
+
 ## setVar(String variableName, Object value)
 Set the value of a given variable
 
