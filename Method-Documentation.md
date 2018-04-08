@@ -1,15 +1,15 @@
-### Variables
+# Variables
 
 ## getVar(String variableName)
 Get the value of a variable
 
-# Parameters:
+### Parameters:
 _variableName_ - The name of the variable you want to get the current value of
 
-# Alias:
+### Alias:
 checkVar, getDate, getVariable
 
-# Example:
+### Example:
 `
 setVar("test", true);
 
