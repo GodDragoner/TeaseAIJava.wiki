@@ -74,3 +74,17 @@ _secondsToWait_ - The amount of seconds you want to wait before continuing
 **Example:**
 
 `showTeaseImage(5);`
+
+### lockImages()
+Prevents the domme from changing the current image when she is talking.
+
+**Example:**
+
+`lockImages();`
+
+### unlockImages()
+Allows the domme to change the current image when she is talking to one from her active set.
+
+**Example:**
+
+`unlockImages();`
