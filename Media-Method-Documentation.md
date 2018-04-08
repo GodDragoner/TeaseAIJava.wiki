@@ -33,6 +33,27 @@ _wait_ - Whether you want to wait for the audio file to end
 
 `playAudio("Sounds/SomeSounds/run.mp3", true);`
 
+***
+
+### stopAudio()
+Stops all audio that is being played right now.
+
+**Example:**
+
+`stopAudio();`
+
+***
+
+### stopAudio(String path)
+Stops the specific audio file if it is being played right now.
+
+**Parameters:**
+
+_path_ - The path to the audio file that you want to stop playing
+
+**Example:**
+
+`stopAudio("Sounds/SomeSounds/run.mp3");`
 
 ***
 
@@ -90,3 +111,31 @@ _secondsToWait_ - The amount of seconds you want to wait before continuing
 **Example:**
 
 `showImage("Images/SomeImages/leaf.jpg", 5);`
+
+***
+
+### showCategoryImage(String type)
+Shows an image file of a certain type.
+
+**Parameters:**
+
+_type_ - The [type](https://github.com/GodDragoner/TeaseAIJava/wiki/Media-Types) you want the picture to belong to 
+
+**Example:**
+
+`showCategoryImage("BLOWJOB");`
+
+***
+
+### showCategoryImage(String type, int secondsToWait)
+Shows an image file of a certain type and waits for x seconds.
+
+**Parameters:**
+
+_type_ - The [type](https://github.com/GodDragoner/TeaseAIJava/wiki/Media-Types) you want the picture to belong to 
+
+_secondsToWait_ - The amount of seconds you want to wait before continuing
+
+**Example:**
+
+`showCategoryImage("BLOWJOB", 5);`
