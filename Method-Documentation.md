@@ -10,9 +10,8 @@ _variableName_ - The name of the variable you want to get the current value of
 checkVar, getDate, getVariable
 
 ### Example:
-```
 `setVar("test", true);`
 
 `if(getVar("test")) {`
     `sendMessage('Test');`
-`}``
+`}`
