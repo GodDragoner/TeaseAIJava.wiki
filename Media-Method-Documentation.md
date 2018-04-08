@@ -139,3 +139,25 @@ _secondsToWait_ - The amount of seconds you want to wait before continuing
 **Example:**
 
 `showCategoryImage("BLOWJOB", 5);`
+
+***
+
+### showTeaseImage()
+Shows an image from one of the url files that are used for teasing.
+
+**Example:**
+
+`showTeaseImage();`
+
+***
+
+### showTeaseImage(int secondsToWait)
+Shows an image from one of the url files that are used for teasing and waits for x seconds.
+
+**Parameters:**
+
+_secondsToWait_ - The amount of seconds you want to wait before continuing
+
+**Example:**
+
+`showTeaseImage(5);`
