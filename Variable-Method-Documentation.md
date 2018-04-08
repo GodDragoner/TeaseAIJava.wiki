@@ -76,3 +76,45 @@ delVar, deleteVariable
 `deleteVar("someBoolean");`
 
 `deleteVar("someNumber");`
+
+***
+
+### setDate(String variableName)
+Sets a given variable to the current date.
+
+**Parameters:**
+_variableName_ - The name of the variable you want to set to the current date
+
+**Example:**
+
+`setDate("someDate");`
+
+`date = getVar("someDate");`
+
+`date.addMinute(5).addDay(5);`
+
+`sendMessage(date.hasPassed());` -> Prints false
+
+`date.addDay(-6);`
+
+`sendMessage(date.hasPassed());` -> Prints true
+
+***
+
+### setTempDate(String variableName)
+Sets a given variable to the current date temporary for this session only.
+
+**Parameters:**
+_variableName_ - The name of the variable you want to set to the current date
+
+**Example:**
+
+`date = setTempDate("someDate");`
+
+`date.addMinute(5).addDay(5);`
+
+`sendMessage(date.hasPassed());` -> Prints false
+
+`date.addDay(-6);`
+
+`sendMessage(date.hasPassed());` -> Prints true
