@@ -1,6 +1,6 @@
 Welcome to the TeaseAIJava wiki!
 
-## You want to get started?
+## You want to get started programming a personality?
 Check [this](https://github.com/GodDragoner/TeaseAIJava/wiki/Getting-started-creating-a-personality) out.
 
 
