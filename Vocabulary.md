@@ -41,5 +41,13 @@ slave
 
 The first line is the name for the vocabulary. The following lines are the strings for the vocabulary pool. The vocabularies directory is scanned automatically on startup and thus it does not require any interaction other than creating said file.
 
+### Vocabularies provided by the system
+_subname_ -> The name of the sub
+domname -> The name of the dom
+domfriend1name -> The name of the first dom friend
+domfriend2name -> The name of the second dom friend
+domfriend3name -> The name of the third dom friend
+
 ### Good to know
 Vocabularies can refer to other vocabularies which means you can have a vocabulary called "slut" whose pool consists of "bitch, slut, %name%" and then you could have your "name" vocab. If the "slut" vocab is now used and %name% is selected it will replace %name% with a corresponding string from "name"'s pool.
+Vocabularies also do not mind about the case. Which means the vocabulary "name" can also be called using %NaMe%.
