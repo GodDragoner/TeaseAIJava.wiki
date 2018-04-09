@@ -14,3 +14,72 @@ I do not recommend this method because whenever your personality folder name cha
 
 ***
 
+### How do I send a message to the sub and directly execute the following code?
+By default the program adds a delay after each message before continuing that is based on the length of the message so the sub has the time to read it. If you want to skip this delay just use:
+
+`sendMessage("Your message", 0);`
+
+This will send the message and sets the delay to 0 seconds, which means it will automatically continue with the following code. This can be used to executed directly afterwards/kinda "simultaneously" or send rapid messages.
+
+***
+
+### How would I wait for the sub to be on the edge?
+Code example:
+```
+sendMessage("Edge!", 0);
+startStroking(250);
+startEdge();
+
+while(!isOnEdge()) {
+   java.lang.Thread.sleep(100);
+}
+
+stopStroking();
+sendMessage("Hold the edge!", 10);
+endEdge();
+sendMessage("Let go!");
+```
+
+So what does this exactly do? Well first of all it sends the message "Edge!" to the sub and waits for 0 seconds. The 0 is important here because by default the program adds a default delay after each message so the sub has the time to read it, however in this case we want to directly execute the next two statements. Afterwards it starts the metronome and registers the sub as edging. Then it checks whether the sub is on the edge every 100 MILLISECONDS. It does that by looping `java.lang.Thread.sleep(100);` while the sub is NOT on the edge. _java.lang.Thread.sleep(x)_ waits/sleeps the current execution of the code for x milli seconds. In this case 100. If _isOnEdge()_ returns true because the sub is on the edge it will exit this loop and will then continue with the following code.
+
+***
+
+### How would I implement edging taunts?
+Yes there is no native feature for this however it is quite easy to implement on your own. I think I can just give you a quick example so you understand how I would handle it:
+```
+function edge() {
+   startStroking(250);
+   sendMessage("Edge!");
+   startEdge();
+   sendEdgeTaunts();
+   stopStroking();
+   endEdge();
+   sendMessage("Okay, let's continue!");
+}
+
+function sendEdgeTaunts() {
+   iterationsToGo = randomInteger(4, 12);
+   
+   var millisecondsToWait = 500;
+   while(iterationsToGo > 0) {
+      if(isOnEdge()) {
+         stopStroking();
+         sendMessage("You are on the edge!");
+         return;
+      }
+      
+      iterationsToGo--;
+      java.lang.Thread.sleep(millisecondsToWait);
+   }
+
+   //You can chose a random fitting taunt message somehow here
+   sendMessage("Come on!");
+   sendEdgeTaunts();
+}
+
+function randomInteger(lowest, highest) {
+   return Math.floor(Math.random() * highest) + lowest;
+}
+```
+
+How does this work? Well it starts the edging process. Afterwards it checks whether the sub is on the edge every 500 milli seconds. If the sub is on the edge it will send the message "You are on the edge!" to the chat and exit the taunt cycle and go back to the _edge()_ method. Now after this loop has run for x times it will exit the loop and send a message such as "Come on!" to the sub. Afterwards it will start all over again. This allows you to create stroking or edging taunts.
