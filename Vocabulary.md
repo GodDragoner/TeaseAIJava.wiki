@@ -43,9 +43,13 @@ The first line is the name for the vocabulary. The following lines are the strin
 
 ### Vocabularies provided by the system
 _subname_ -> The name of the sub
+
 domname -> The name of the dom
+
 domfriend1name -> The name of the first dom friend
+
 domfriend2name -> The name of the second dom friend
+
 domfriend3name -> The name of the third dom friend
 
 ### Good to know
