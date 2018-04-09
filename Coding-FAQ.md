@@ -52,7 +52,6 @@ function edge() {
    sendMessage("Edge!");
    startEdge();
    sendEdgeTaunts();
-   stopStroking();
    endEdge();
    sendMessage("Okay, let's continue!");
 }
