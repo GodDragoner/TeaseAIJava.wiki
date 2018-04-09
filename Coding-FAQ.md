@@ -47,35 +47,47 @@ So what does this exactly do? Well first of all it sends the message "Edge!" to 
 ### How would I implement edging taunts?
 Yes there is no native feature for this however it is quite easy to implement on your own. I think I can just give you a quick example so you understand how I would handle it:
 ```
+//Call this function somewhere after loading/running this file first
 function edge() {
+   //Start stroking and send edging stuff
    startStroking(250);
    sendMessage("Edge!");
    startEdge();
+   //Start the edging taunts
    sendEdgeTaunts();
+   //If this is executed the sub is on the edge and the taunt cycle was broken
    endEdge();
+   //Yea do whatever you want to do now
    sendMessage("Okay, let's continue!");
 }
 
 function sendEdgeTaunts() {
+   //Select a random amount of iterations and we will wait based on that random amount before sending a taunt message
    iterationsToGo = randomInteger(4, 12);
    
+   //Just how long you want each iteration to take
    var millisecondsToWait = 500;
+   //Start our loop and continue until iterationsToGo are equal or less than zero
    while(iterationsToGo > 0) {
+      //Is the sub on the edge?
       if(isOnEdge()) {
+         //Okay stop stroking and exit this loop and function
          stopStroking();
          sendMessage("You are on the edge!");
          return;
       }
-      
+      //Sub is not on edge, which means we subtract one from our iterations and wait for 500 milliseconds afterwards
       iterationsToGo--;
       java.lang.Thread.sleep(millisecondsToWait);
    }
 
    //You can chose a random fitting taunt message somehow here
    sendMessage("Come on!");
+   //Start the whole thing all over again
    sendEdgeTaunts();
 }
 
+//Just a function to generate a random integer
 function randomInteger(lowest, highest) {
    return Math.floor(Math.random() * highest) + lowest;
 }
