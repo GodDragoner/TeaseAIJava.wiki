@@ -2,6 +2,7 @@ Welcome to the TeaseAIJava wiki!
 
 
 ## Method Documentation:
+[Chat](https://github.com/GodDragoner/TeaseAIJava/wiki/Chat-Methods)
 
 [Variables](https://github.com/GodDragoner/TeaseAIJava/wiki/Variable-Methods)
 
@@ -11,6 +12,16 @@ Welcome to the TeaseAIJava wiki!
 
 [Video](https://github.com/GodDragoner/TeaseAIJava/wiki/Video-Methods)
 
+[Stroking](https://github.com/GodDragoner/TeaseAIJava/wiki/Stroking-Methods)
+
+[Edging](https://github.com/GodDragoner/TeaseAIJava/wiki/Edge-Methods)
+
+[Chat](https://github.com/GodDragoner/TeaseAIJava/wiki/Chat-Methods)
+
 ## Misc.:
 
 [Vocabulary](https://github.com/GodDragoner/TeaseAIJava/wiki/Vocabulary)
+
+[Responses](https://github.com/GodDragoner/TeaseAIJava/wiki/Responses)
+
+[Answers](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object)
