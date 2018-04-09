@@ -23,6 +23,11 @@ This will send the message and sets the delay to 0 seconds, which means it will 
 
 ***
 
+### How can I print the sub name or dom name?
+Look up the vocabularies that are provided by the system [here](https://github.com/GodDragoner/TeaseAIJava/wiki/Vocabulary) in the "Vocabularies provided by the system" section.
+
+***
+
 ### How would I wait for the sub to be on the edge?
 Code example:
 ```
