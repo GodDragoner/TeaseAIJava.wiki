@@ -108,3 +108,33 @@ function randomInteger(lowest, highest) {
 ```
 
 How does this work? Well it starts the edging process. Afterwards it checks whether the sub is on the edge every 500 milli seconds. If the sub is on the edge it will send the message "You are on the edge!" to the chat and exit the taunt cycle and go back to the _edge()_ method. Now after this loop was run x times (_iterationsToGo = randomInteger(4, 12);_) it will exit the loop and send a message such as "Come on!" to the sub. Afterwards it will start all over again. This allows you to create stroking or edging taunts.
+
+***
+
+### How would I send a "system" message or a custom message?
+This is going more into the depth and thus it might require you to know more about java etc.. However here is a short example:
+
+```
+textVar = new javafx.scene.text.Text("Test");
+textVar.setFill(javafx.scene.paint.Color.MEDIUMVIOLETRED);
+textVar.setFont(javafx.scene.text.Font.font(null, javafx.scene.text.FontWeight.BOLD, 13));
+
+sendCustomMessage(textVar);
+```
+
+This displays a purple bold message with the font size set to 13 that reads "Test" in the chat window. If you want more information on all the possibilities check [this](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/text/Text.html) out. Regarding the "javafx.scene.text." stuff: This is something like a folder path for java class files called packages. Because we are accessing java stuff from javascript we'll need to hand the program the exact package location that the program needs to look for.
+
+This function actually accepts a text enumeration and will add them all together to form one line. Which means:
+
+```
+textVar = new javafx.scene.text.Text("Test: ");
+textVar.setFill(javafx.scene.paint.Color.MEDIUMVIOLETRED);
+textVar.setFont(javafx.scene.text.Font.font(null, javafx.scene.text.FontWeight.BOLD, 13));
+
+textVar2 = new javafx.scene.text.Text("Hello");
+textVar2.setFill(javafx.scene.paint.Color.AQUA);
+textVar2.setFont(javafx.scene.text.Font.font(null, javafx.scene.text.FontWeight.BOLD, 13));
+
+sendCustomMessage(textVar, textVar2);
+```
+will display "Test: Hello" in the chat. "Test: " being purple and "Hello" being aqua. Of course you can always message me if you want to do something like this and are kinda stuck.
