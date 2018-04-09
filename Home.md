@@ -28,3 +28,6 @@ Check [this](https://github.com/GodDragoner/TeaseAIJava/wiki/Getting-started-cre
 [Responses](https://github.com/GodDragoner/TeaseAIJava/wiki/Responses)
 
 [Answers](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object)
+
+## Coding FAQ: [https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ](https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ)
+
