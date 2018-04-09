@@ -16,5 +16,6 @@ If you are new to javascript or coding in general I can just recommend this [gui
 
 If you are just new to this api/program you should take a look at all the method documentations that are listed on the [main wiki page](https://github.com/GodDragoner/TeaseAIJava/wiki).
 
-Looking for a good editor? You can use [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/) for starters. However Notepad++ does not support syntax validation by default, which means you can use pages like [this](http://jshint.com/) to validate your code syntax.
+### Looking for a good editor?
+You can use [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/) for starters. However Notepad++ does not support syntax validation by default, which means you can use pages like [this](http://jshint.com/) to validate your code syntax.
 If you want a more advanced one you can try to look [here](https://ourcodeworld.com/articles/read/200/top-7-best-free-web-development-ide-for-javascript-html-and-css) for one. I can recommend NetBeans, Visual Studio Code, Atom and Komodo Edit.
