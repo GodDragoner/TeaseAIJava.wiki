@@ -15,3 +15,6 @@ That's it. That's everything that is required to write your first personality an
 If you are new to javascript or coding in general I can just recommend this [guide](https://www.w3schools.com/js/js_statements.asp). Ignore all the html related stuff and just focus on the programming syntaqx parts such as variables, arrays etc..
 
 If you are just new to this api/program you should take a look at all the method documentations that are listed on the [main wiki page](https://github.com/GodDragoner/TeaseAIJava/wiki).
+
+Looking for a good editor? You can use [https://notepad-plus-plus.org/](https://notepad-plus-plus.org/) for starters.
+If you want a more advanced one you can try to look [here](https://ourcodeworld.com/articles/read/200/top-7-best-free-web-development-ide-for-javascript-html-and-css) for a more advanced one. I can recommend NetBeans, Visual Studio Code, Atom and Komodo Edit.
