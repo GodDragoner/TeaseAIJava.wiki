@@ -55,3 +55,25 @@ _secondsToWait_ - The amount of seconds you want to wait before continuing
 `showCategoryVideo("BLOWJOB", 5);`
 
 ***
+
+### stopVideo()
+Stops playing the current video.
+
+**Example:**
+
+`stopVideo();`
+
+***
+
+### isPlayingVideo()
+Returns whether a video is currently being played.
+
+**Example:**
+
+```
+if(isPlayingVideo()) {
+   stopVideo();
+}
+```
+
+***
