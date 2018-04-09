@@ -26,14 +26,17 @@ This will send the message and sets the delay to 0 seconds, which means it will 
 ### How would I wait for the sub to be on the edge?
 Code example:
 ```
+//Start by sending the message and IMMEDIATELY executing the code afterwards (thats why the 0 is there)
 sendMessage("Edge!", 0);
 startStroking(250);
 startEdge();
 
+//Now we will check whether the sub is on the egde every 100 milliseconds
 while(!isOnEdge()) {
    java.lang.Thread.sleep(100);
 }
 
+//Okay sub is on edge, we can do our thing now
 stopStroking();
 sendMessage("Hold the edge!", 10);
 endEdge();
@@ -50,8 +53,8 @@ Yes there is no native feature for this however it is quite easy to implement on
 //Call this function somewhere after loading/running this file first
 function edge() {
    //Start stroking and send edging stuff
+   sendMessage("Edge!", 0);
    startStroking(250);
-   sendMessage("Edge!");
    startEdge();
    //Start the edging taunts
    sendEdgeTaunts();
