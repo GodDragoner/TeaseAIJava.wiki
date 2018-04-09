@@ -28,6 +28,12 @@ Look up the vocabularies that are provided by the system [here](https://github.c
 
 ***
 
+### How can I make other doms join the chat?
+To let other doms use the chat you can just use the setSender function. Look it up [here](https://github.com/GodDragoner/TeaseAIJava/wiki/Chat-Methods).
+
+
+***
+
 ### How would I wait for the sub to be on the edge?
 Code example:
 ```
