@@ -21,8 +21,8 @@ For example like this:
 
 `addResponseRegex("hey([ ]|$)", "hello([ ]|$)", "hi([ ]|$)");`
 
-This will trigger the response if the sub starts his string with "hey", "hello", or "hi" however the string has to end behind these three words or a space has to follow. Which means "Hey" triggers the response, "Hey Mistress" does to but "shit" does not, even though it contains "hi". This can come in handy if you want to react to more complicated sentences or in this example if you want to ignore certain conditions where hi might be in the string but not used as a single word.
-There is no way you could check like this with a normal indicator, because you can only check for "hi" or "hi " but not for "hi _+ end of the sentence_".
+This will trigger the response if the sub starts his string with "hey", "hello", or "hi" however the string has to end behind these three words or a space has to follow. Which means "Hey" triggers the response, "Hey Mistress" does too but "shit" does not, even though it contains "hi". This can come in handy if you want to react to more complicated sentences or in this example if you want to ignore certain conditions where "hi" might be in the string but not used as a single word.
+There is no way you could check for this with a normal indicator, because you can only check for "hi" or "hi " but not for "hi _+ end of the sentence_".
 
 Regarding the function "fuckMeResponse(message)": This function is called with the corresponding message whenever your response is triggered. The method needs to be named as follows: fileName without the file extension + "Response". However the first letter must always be lower case! Which means FuckMe.js turns into fuckMe + "Response" = fuckMeResponse. This function also needs to return a boolean. Either true, if we successfully triggered the response, which means the message that the domme was going to send before will be cancelled or false if you want to continue normally.
 
