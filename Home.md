@@ -1,5 +1,8 @@
 Welcome to the TeaseAIJava wiki!
 
+## You want to get started?
+Check [this](https://github.com/GodDragoner/TeaseAIJava/wiki/Getting-started-creating-a-personality) out.
+
 
 ## Method Documentation:
 [Chat](https://github.com/GodDragoner/TeaseAIJava/wiki/Chat-Methods)
