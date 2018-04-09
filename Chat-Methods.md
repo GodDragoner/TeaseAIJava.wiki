@@ -76,3 +76,24 @@ while (true) {
 }
 sendMessage("Okay, let's move on");
 ```
+
+***
+
+### setSender(int senderId)
+Sets the current active message sender in the chat. Which means any sendMessage or sendInput call will be send from that person's "account".
+
+**Parameters:**
+
+_senderId_ - The id of the sender. **1** for the normal dom, **2** for the first dom friend, **3** for the second dom friend and **4** for the third dom friend.
+
+
+**Alias:**
+setDom
+
+**Example:**
+
+```
+sendMessage("Okay %domFriend1Name% will now take over!");
+setSender(2);
+sendMessage("Hello %subName%");
+```
