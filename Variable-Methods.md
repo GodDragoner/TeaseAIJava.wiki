@@ -118,3 +118,18 @@ _variableName_ - The name of the variable you want to set to the current date
 `date.addDay(-6);`
 
 `sendMessage(date.hasPassed());` -> Prints true
+
+### Variables provided by the system
+_startDate_ -> The date at that the session started
+
+_prefSessionLength_ -> The amount of minutes that sub prefers as a session length
+
+_subName_ -> The name of the sub
+
+_domName_ -> The name of the dom
+
+_domFriend1Name_ -> The name of the first dom friend
+
+_domFriend2Name_ -> The name of the second dom friend
+
+_domFriend3Name_ -> The name of the third dom friend
