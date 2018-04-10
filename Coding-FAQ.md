@@ -138,3 +138,30 @@ textVar2.setFont(javafx.scene.text.Font.font(null, javafx.scene.text.FontWeight.
 sendCustomMessage(textVar, textVar2);
 ```
 will display "Test: Hello" in the chat. "Test: " being purple and "Hello" being aqua. Of course you can always message me if you want to do something like this and are kinda stuck.
+
+***
+
+### I want to know when to end the session based on the subs preference
+This is fairly simply:
+```
+//Get the preferred session length in minutes
+preferredSessionLength = getVar("prefSessionLength");
+//Send the messages just to show of what the variable values are
+sendMessage("Your preference is " + preferredSessionLength*60 + " seconds.");
+sendMessage("Seconds passed since start: " + (getMillisPassed()/(1000));
+
+//Turn the minutes into seconds and the milliseconds into seconds
+if(preferredSessionLength*60 < (getMillisPassed()/1000)) {
+   //I guess we reached the time limit
+   sendMessage("Should we end the session?");
+}
+
+//Get the amount of milliseconds that passed since the start of the session
+function getMillisPassed() {
+   var startedAt = getVariable("startDate").getTimeInMillis();
+   var n = new Date().getTime();
+   return n - startedAt;
+}
+```
+
+Mind that this is just something that you can use to determine the session length. You can also use any custom solution of course based on custom dates and a custom duration.
