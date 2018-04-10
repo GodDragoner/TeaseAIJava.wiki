@@ -119,6 +119,8 @@ _variableName_ - The name of the variable you want to set to the current date
 
 `sendMessage(date.hasPassed());` -> Prints true
 
+***
+
 ### Variables provided by the system
 _startDate_ -> The date at that the session started
 
