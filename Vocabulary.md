@@ -31,15 +31,13 @@ _pool_ - An enumaration of strings that should be in the pool for the given voca
 
 The other method would be to create a corresponding file inside the Vocabularies folder of your personality. You can name it however you like but it needs to be a .txt file. The content looks as follows:
 
-name
-
 slut
 
 pig
 
 slave
 
-The first line is the name for the vocabulary. The following lines are the strings for the vocabulary pool. The vocabularies directory is scanned automatically on startup and thus it does not require any interaction other than creating said file.
+The lines are the strings for the vocabulary pool. The vocabularies directory is scanned automatically on startup and thus it does not require any interaction other than creating said file.
 
 ### Vocabularies provided by the system
 _subname_ -> The name of the sub
