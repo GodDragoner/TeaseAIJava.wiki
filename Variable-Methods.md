@@ -10,12 +10,28 @@ _variableName_ - The name of the variable you want to get the current value of
 checkVar, getDate, getVariable
 
 **Example:**
-`setVar("test", true);`
+```
+setVar("test", true);
+if(getVar("test")) {
+   sendMessage('Test');
+}
+```
+***
 
-`if(getVar("test")) {`
-    `sendMessage('Test');`
-`}`
+### getVar(String variableName, Object defaultValue)
+Gets the value of a variable and if it does not exist it returns the default value.
 
+**Parameters:**
+_variableName_ - The name of the variable you want to get the current value of
+
+_defaultValue_ - The default value that is returned if the variable does not exist
+
+**Example:**
+```
+if(getVar("test", false)) {
+   sendMessage('Test');
+}
+```
 ***
 
 ### setVar(String variableName, Object value)
