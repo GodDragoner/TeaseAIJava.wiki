@@ -113,6 +113,29 @@ sendVirtualAssistantMessage("%Good%");
 
 ***
 
+### replaceVocab(String string)
+Replaces all vocabularies in the given string and returns the modified string.
+
+**Parameters:**
+
+_string_ - The string containing the vocabularies that you want to replace
+
+**Alias:**
+replaceVocabs, replaceVocabularies
+
+**Example:**
+
+```
+message = replaceVocab(message);
+text = new javafx.scene.text.Text(message);
+text.setFill(javafx.scene.paint.Color.ROYALBLUE);
+text.setFont(javafx.scene.text.Font.font(null, javafx.scene.text.FontWeight.MEDIUM, 13));
+
+sendCustomMessage(text);
+```
+
+***
+
 ### setSender(int senderId)
 Sets the current active message sender in the chat. Which means any sendMessage or sendInput call will be send from that person's "account".
 
