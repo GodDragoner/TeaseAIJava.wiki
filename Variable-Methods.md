@@ -135,3 +135,5 @@ _domFriend1Name_ -> The name of the first dom friend
 _domFriend2Name_ -> The name of the second dom friend
 
 _domFriend3Name_ -> The name of the third dom friend
+
+_personalityVersion_ -> Version of the personality taken from the personality.properties file
