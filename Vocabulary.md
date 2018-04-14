@@ -39,6 +39,19 @@ slave
 
 The lines are the strings for the vocabulary pool. The vocabularies directory is scanned automatically on startup and thus it does not require any interaction other than creating said file.
 
+### Runnable vocabularies
+There is also the possibility to create a runnable vocabulary. Runnable vocabularies execute a function once they are found in a string and then they are replaced by the string that the function returns. How to create a runnable vocab you might ask? Just place a .js instead of a .txt file inside the vocabularies directory. The .js file should contain nothing but a function named like this:
+fileName + Vocabulary. Which means the first letter is always small. For example if your file is named GoodToKnow.js the file's content should look like this:
+```
+function goodToKnowVocabulary() {
+    var answers = ["Good", "Very good", "Excellent", "Perfect", "Great", "Marvelous", "Wonderful", "Splendid"];
+    if(randomInteger(1, 10) == 1) playSound("Audio/Spicy/QuestionAndShortWords/Good/*.mp3");
+    return answers[randomInteger(0, answers.length - 1)];
+}
+```
+
+This vocabulary returns a random string from the answers list and in 1/1o cases it plays a sound file.
+
 ### Vocabularies provided by the system
 _subname_ -> The name of the sub
 
