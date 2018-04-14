@@ -165,3 +165,13 @@ function getMillisPassed() {
 ```
 
 Mind that this is just something that you can use to determine the session length. You can also use any custom solution of course based on custom dates and a custom duration.
+
+***
+
+### How do I end the session in the middle of the code?
+endSession() is the function to go with.
+Example:
+```
+sendMessage("Hello %subName%");
+endSession();
+```
