@@ -79,6 +79,40 @@ sendMessage("Okay, let's move on");
 
 ***
 
+### createInput(int secondsTillTimeout)
+Returns an [answer](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object) object and afterwards waits for a message from the sub for a max of x seconds.
+
+**Parameters:**
+
+_secondsTillTimeout_ - The duration in seconds to wait before the answer should timeout
+
+**Alias:**
+waitForInput
+
+**Example:**
+
+```
+sendVirtualAssistantMessage("Are you here to serve full or part time?", false);
+answer = createInput();
+
+while (true) {
+    if (answer.isLike("part time", "parttime", "part")) {
+        setVar("slaveType", 0);
+        break;
+    } else if (answer.isLike("full time", "fulltime", "full")) {
+        setVar("slaveType", 1);
+        break;
+    } else {
+        sendVirtualAssistantMessage("Full time or part time slave?");
+        answer.loop();
+    }
+}
+
+sendVirtualAssistantMessage("%Good%");
+```
+
+***
+
 ### setSender(int senderId)
 Sets the current active message sender in the chat. Which means any sendMessage or sendInput call will be send from that person's "account".
 
