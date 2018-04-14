@@ -5,6 +5,9 @@ Plays an audio file that matches the given path.
 
 _path_ - The path you want to play an audio file from
 
+**Alias:**
+playSound
+
 **Example:**
 
 `playAudio("Sounds/SomeSounds/run.mp3");`
@@ -26,6 +29,9 @@ Plays an audio file that matches the given path and if wait is true waits for th
 _path_ - The path you want to play an audio file from
 
 _wait_ - Whether you want to wait for the audio file to end
+
+**Alias:**
+playSound
 
 **Example:**
 
