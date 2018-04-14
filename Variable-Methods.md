@@ -16,6 +16,7 @@ if(getVar("test")) {
    sendMessage('Test');
 }
 ```
+
 ***
 
 ### getVar(String variableName, Object defaultValue)
@@ -32,6 +33,7 @@ if(getVar("test", false)) {
    sendMessage('Test');
 }
 ```
+
 ***
 
 ### setVar(String variableName, Object value)
@@ -134,6 +136,25 @@ _variableName_ - The name of the variable you want to set to the current date
 `date.addDay(-6);`
 
 `sendMessage(date.hasPassed());` -> Prints true
+
+***
+
+### isVar(String variableName)
+Returns true if the variable exists/was set before.
+
+**Parameters:**
+_variableName_ - The name of the variable you want to check for
+
+**Alias:**
+isVariable
+
+**Example:**
+```
+setVar("test", true);
+if(isVariable("test")) {
+   sendMessage('Test exists!');
+}
+```
 
 ***
 
