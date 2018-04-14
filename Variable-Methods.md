@@ -66,7 +66,7 @@ _variableName_ - The name of the variable you want to set the current value of
 _value_ - The value you want to assign to the variable
 
 **Alias:**
-setTempVariable
+setTempVariable, setTempFlag
 
 **Example:**
 
