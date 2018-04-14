@@ -6,6 +6,9 @@ Plays a video file that matches the given path.
 
 _path_ - The path you want to play a video file from
 
+**Alias:**
+showVideo, displayVideo
+
 **Example:**
 
 `playVideo("Videos/SomeVideos/talkingDog.mp4");`
@@ -22,6 +25,9 @@ _path_ - The path you want to play a video file from
 
 _wait_ - Whether you want to wait for the video file to end
 
+**Alias:**
+showVideo, displayVideo
+
 **Example:**
 
 `playVideo("Videos/SomeVideos/talkingDog.mp4", true);`
@@ -34,6 +40,9 @@ Plays a video file of a certain type.
 **Parameters:**
 
 _type_ - The [type](https://github.com/GodDragoner/TeaseAIJava/wiki/Media-Types) you want the video to belong to 
+
+**Alias:**
+playCategoryVideo, displayCategoryVideo
 
 **Example:**
 
@@ -49,6 +58,9 @@ Plays a video file of a certain type and waits for x seconds.
 _type_ - The [type](https://github.com/GodDragoner/TeaseAIJava/wiki/Media-Types) you want the video to belong to 
 
 _secondsToWait_ - The amount of seconds you want to wait before continuing
+
+**Alias:**
+playCategoryVideo, displayCategoryVideo
 
 **Example:**
 
