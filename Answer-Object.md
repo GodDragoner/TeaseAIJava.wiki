@@ -24,6 +24,18 @@ _Returns whether the answer has timed out._
 **answer::loop()**
 _Loops the answer if you want to wait for a new message from the sub._
 
+**answer::isInteger()/isInt()**
+_Returns whether the answer is an integer_
+
+**answer::getInteger()/getInt()**
+_Returns the integer object represented by the answer. Never use without checking isInteger first_
+
+**answer::isDouble()**
+_Returns whether the answer is a double_
+
+**answer::getDouble()**
+_Returns the double object represented by the answer. Never use without checking isDouble first_
+
 ### Okay, I get it but still I want an example
 ```
 answer = sendInput("Hey %name%");
