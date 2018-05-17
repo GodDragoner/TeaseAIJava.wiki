@@ -21,7 +21,7 @@ Check [this](https://github.com/GodDragoner/TeaseAIJava/wiki/Getting-started-cre
 
 [Chat](https://github.com/GodDragoner/TeaseAIJava/wiki/Chat-Methods)
 
-[Misc](https://github.com/GodDragoner/TeaseAIJava/wiki/Misc-Metods)-
+[Misc](https://github.com/GodDragoner/TeaseAIJava/wiki/Misc-Metods)
 
 ## Misc.:
 
