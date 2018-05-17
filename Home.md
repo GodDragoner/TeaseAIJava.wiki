@@ -29,6 +29,8 @@ Check [this](https://github.com/GodDragoner/TeaseAIJava/wiki/Getting-started-cre
 
 [Answers](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object)
 
+[Date](https://github.com/GodDragoner/TeaseAIJava/wiki/Date-Object)
+
 ## Coding FAQ: 
 [https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ](https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ)
 
