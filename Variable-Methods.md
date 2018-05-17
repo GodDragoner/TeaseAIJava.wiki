@@ -99,6 +99,23 @@ delVar, deleteVariable
 
 ***
 
+### setDate()
+Returns a date object of the current time.
+
+**Example:**
+
+```
+date = setDate();`
+date.addMinute(5).addDay(5);
+sendMessage(date.hasPassed()); // Prints false
+
+date.addDay(-6);
+
+sendMessage(date.hasPassed()); // Prints true
+```
+
+***
+
 ### setDate(String variableName)
 Sets a given variable to the current date.
 
@@ -135,6 +152,10 @@ _date_ - The date you want to set the variable to
 date = setDate();
 date.addDay(5);
 setDate("testDate", date);
+
+//Alternative
+setVar("testDate", date);
+
 ```
 
 ***
