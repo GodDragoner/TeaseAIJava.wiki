@@ -83,6 +83,42 @@ sendMessage("Okay, let's move on");
 
 ***
 
+### createInput(String... options)
+Returns an [answer](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object) object and afterwards waits for a message from the sub for a max of x seconds.
+
+**Parameters:**
+
+_options_ - Optional: Add any amount of strings to the list of arguments to add all of them as options to the lazy sub interface.
+
+**Alias:**
+waitForInput
+
+**Example:**
+
+```
+sendVirtualAssistantMessage("Are you here to serve full or part time?", false);
+answer = createInput("Part Time", "Full Time");
+
+while (true) {
+    if (answer.isLike("part time", "parttime", "part")) {
+        setVar("slaveType", 0);
+        answer.clearOptions();
+        break;
+    } else if (answer.isLike("full time", "fulltime", "full")) {
+        setVar("slaveType", 1);
+        answer.clearOptions();
+        break;
+    } else {
+        sendVirtualAssistantMessage("Full time or part time slave?");
+        answer.loop();
+    }
+}
+
+sendVirtualAssistantMessage("%Good%");
+```
+
+***
+
 ### createInput(int secondsTillTimeout, String... options)
 Returns an [answer](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object) object and afterwards waits for a message from the sub for a max of x seconds.
 
@@ -94,27 +130,6 @@ _options_ - Optional: Add any amount of strings to the list of arguments to add 
 
 **Alias:**
 waitForInput
-
-**Example:**
-
-```
-sendVirtualAssistantMessage("Are you here to serve full or part time?", false);
-answer = createInput();
-
-while (true) {
-    if (answer.isLike("part time", "parttime", "part")) {
-        setVar("slaveType", 0);
-        break;
-    } else if (answer.isLike("full time", "fulltime", "full")) {
-        setVar("slaveType", 1);
-        break;
-    } else {
-        sendVirtualAssistantMessage("Full time or part time slave?");
-        answer.loop();
-    }
-}
-
-sendVirtualAssistantMessage("%Good%");
 ```
 
 ***
