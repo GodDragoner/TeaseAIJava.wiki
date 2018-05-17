@@ -36,6 +36,15 @@ _Returns whether the answer is a double_
 **answer::getDouble()**
 _Returns the double object represented by the answer. Never use without checking isDouble first_
 
+**answer::addOption(String optionMessage)**
+_Adds an option to the lazy sub interface that sends the message provided when clicked_
+
+**answer::addOption(String optionName, String optionMessage)**
+_Adds an option to the lazy sub interface that is label with the name provided and that sends the message provided when clicked_
+
+**answer::clearOptions()**
+_Clears all non default options from the lazy sub interface, always use when done with an answer unless you want those options to remain available_
+
 ### Okay, I get it but still I want an example
 ```
 answer = sendInput("Hey %name%");
