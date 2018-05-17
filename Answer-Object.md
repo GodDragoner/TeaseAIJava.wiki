@@ -40,7 +40,7 @@ _Returns the double object represented by the answer. Never use without checking
 _Adds an option to the lazy sub interface that sends the message provided when clicked_
 
 **answer::addOption(String optionName, String optionMessage)**
-_Adds an option to the lazy sub interface that is label with the name provided and that sends the message provided when clicked_
+_Adds an option to the lazy sub interface and sends the message provided when clicked_
 
 **answer::clearOptions()**
 _Clears all non default options from the lazy sub interface, always use when done with an answer unless you want those options to remain available_
