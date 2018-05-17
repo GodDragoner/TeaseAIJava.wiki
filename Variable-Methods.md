@@ -202,6 +202,26 @@ if(isVariable("test")) {
 
 ***
 
+### registerVar(String variableName, String customName, String description)
+Sets the custom name and description of a given variable and will mark it as supported by the personality. Use case? If you want users to modify supported variables without any hassle using the gui.
+
+**Parameters:**
+_variableName_ - The name of the variable you want to register as supported
+
+_customName_ - The custom name you want the variable to have (anything that looks pretty and describes it well)
+
+_description_ - Any description you'd like
+
+**Alias:**
+registerVariable, setSupportedVariable
+
+**Example:**
+```
+registerVariable("anallimit", "Anal Limit", "Is anal a hard limit, allowed, needs to be addressed or still a matter of discussion?");
+```
+
+***
+
 ### Variables provided by the system
 _startDate_ -> The date at that the session started
 
