@@ -25,12 +25,14 @@ _secondsToWaitAfterwards_ - The amount of seconds to wait after the message was 
 
 ***
 
-### sendInput(String message)
+### sendInput(String message, String... options)
 Sends a message to the chat using the current selected sender and returns an [answer](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object) object and afterwards waits for a message from the sub.
 
 **Parameters:**
 
 _message_ - The message to send
+
+_options_ - Optional: Add any amount of strings to the list of arguments to add all of them as options to the lazy sub interface.
 
 **Example:**
 
@@ -49,7 +51,7 @@ sendMessage("You greeted me!");
 
 ***
 
-### sendInput(String message, int secondsTillTimeout)
+### sendInput(String message, int secondsTillTimeout, String... options)
 Sends a message to the chat using the current selected sender and returns an [answer](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object) object and afterwards waits for a message from the sub for a max of x seconds.
 
 **Parameters:**
@@ -57,6 +59,8 @@ Sends a message to the chat using the current selected sender and returns an [an
 _message_ - The message to send
 
 _secondsTillTimeout_ - The duration in seconds to wait before the answer should timeout
+
+_options_ - Optional: Add any amount of strings to the list of arguments to add all of them as options to the lazy sub interface.
 
 **Example:**
 
@@ -79,12 +83,14 @@ sendMessage("Okay, let's move on");
 
 ***
 
-### createInput(int secondsTillTimeout)
+### createInput(int secondsTillTimeout, String... options)
 Returns an [answer](https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object) object and afterwards waits for a message from the sub for a max of x seconds.
 
 **Parameters:**
 
 _secondsTillTimeout_ - The duration in seconds to wait before the answer should timeout
+
+_options_ - Optional: Add any amount of strings to the list of arguments to add all of them as options to the lazy sub interface.
 
 **Alias:**
 waitForInput
