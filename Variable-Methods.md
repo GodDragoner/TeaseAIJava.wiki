@@ -41,6 +41,7 @@ Sets the value of a given variable.
 
 **Parameters:**
 _variableName_ - The name of the variable you want to set the current value of
+
 _value_ - The value you want to assign to the variable
 
 **Alias:**
@@ -63,6 +64,7 @@ Sets the value of a given variable temporary for this session only.
 
 **Parameters:**
 _variableName_ - The name of the variable you want to set the current value of
+
 _value_ - The value you want to assign to the variable
 
 **Alias:**
@@ -124,6 +126,7 @@ Sets a given variable to the given date.
 
 **Parameters:**
 _variableName_ - The name of the variable you want to set to the given date
+
 _date_ - The date you want to set the variable to
 
 **Example:**
