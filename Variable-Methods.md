@@ -119,6 +119,23 @@ _variableName_ - The name of the variable you want to set to the current date
 
 ***
 
+### setDate(String variableName, TeaseDate date)
+Sets a given variable to the given date.
+
+**Parameters:**
+_variableName_ - The name of the variable you want to set to the given date
+_date_ - The date you want to set the variable to
+
+**Example:**
+
+```
+date = setDate();
+date.addDay(5);
+setDate("testDate", date);
+```
+
+***
+
 ### setTempDate(String variableName)
 Sets a given variable to the current date temporary for this session only.
 
