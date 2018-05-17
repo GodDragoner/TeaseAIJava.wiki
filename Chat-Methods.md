@@ -130,7 +130,6 @@ _options_ - Optional: Add any amount of strings to the list of arguments to add 
 
 **Alias:**
 waitForInput
-```
 
 ***
 
