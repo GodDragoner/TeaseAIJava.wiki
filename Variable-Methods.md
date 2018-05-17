@@ -105,13 +105,16 @@ Returns a date object of the current time.
 **Example:**
 
 ```
-date = setDate();`
+date = setDate();
 date.addMinute(5).addDay(5);
 sendMessage(date.hasPassed()); // Prints false
 
 date.addDay(-6);
 
 sendMessage(date.hasPassed()); // Prints true
+
+//Other example
+setDate("nextWeekCheckDate", setDate().addDay(7).setHour(0).setSecond(0).setMinute(0));
 ```
 
 ***
