@@ -36,6 +36,9 @@ _Returns whether the answer is a double_
 **answer::getDouble()**
 _Returns the double object represented by the answer. Never use without checking isDouble first_
 
+**answer::getAnswer()**
+_Returns the answer the user gave as a string_
+
 **answer::addOption(String optionMessage)**
 _Adds an option to the lazy sub interface that sends the message provided when clicked_
 
