@@ -12,7 +12,7 @@ You can also use the native load method of java nashorn, however the path now re
 
 I do not recommend this method because whenever your personality folder name changes (for example if you change the version and append it to the name: "Example Personality 1.1") it will break.
 
-**Keep in mind** when using "\\" instead of "/" you'll have to go with "\\" because "\\\" escapes the character. The path `run("Personalities/YourPersonalityFolderName/Modules/Tease/first.js")` would then look like this: `run("Personalities\\YourPersonalityFolderName\\Modules\\Tease\\first.js")`
+**Keep in mind** when using "\\" instead of "/" you'll have to go with "\\\\" because "\" escapes the character. The path `run("Personalities/YourPersonalityFolderName/Modules/Tease/first.js")` would then look like this: `run("Personalities\\YourPersonalityFolderName\\Modules\\Tease\\first.js")`
 
 ***
 
