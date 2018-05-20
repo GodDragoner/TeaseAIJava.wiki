@@ -93,6 +93,8 @@ showTeasePicture, displayTeaseImage, displayTeasePicture
 
 `showTeaseImage(5);`
 
+***
+
 ### createMediaURL(String path)
 Creates a media url file from a file that the path is pointing to. Which means the file needs to be a file following the layout from the **TeaseAI-Java/Images/System/URL Files** folder. Best way to go would just to register an url in the settings gui and then copy it to the path of your choice.
 
@@ -108,12 +110,16 @@ const sexyGirlURL = createMediaURL("URLs/sexygirlsandporn.tumblr.com.txt");
 showImage(sexyGirlURL, 10);
 ```
 
+***
+
 ### lockImages()
 Prevents the domme from changing the current image when she is talking. (Usually the domme changes the shown picture everytime she sends a message to a picture that is selected from her active set)
 
 **Example:**
 
 `lockImages();`
+
+***
 
 ### unlockImages()
 Allows the domme to change the current image when she is talking to one of her active set.
