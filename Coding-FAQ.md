@@ -12,7 +12,7 @@ You can also use the native load method of java nashorn, however the path now re
 
 I do not recommend this method because whenever your personality folder name changes (for example if you change the version and append it to the name: "Example Personality 1.1") it will break.
 
-**Keep in mind** when using "\\" instead of "/" you'll have to go with "\\\\" because "\" escapes the character. The path `run("Personalities/YourPersonalityFolderName/Modules/Tease/first.js")` would then look like this: `run("Personalities\\YourPersonalityFolderName\\Modules\\Tease\\first.js")`
+**Keep in mind** when using "\\" instead of "/" you'll have to go with "\\\\" because "\\" [escapes](https://mathiasbynens.be/notes/javascript-escapes) the next character in javascript. The path `run("Personalities/YourPersonalityFolderName/Modules/Tease/first.js")` would then look like this: `run("Personalities\\YourPersonalityFolderName\\Modules\\Tease\\first.js")`
 
 ***
 
@@ -176,4 +176,20 @@ Example:
 ```
 sendMessage("Hello %subName%");
 endSession();
+```
+
+***
+
+### How to show pictures from a custom tublr url/pool?
+createMediaURL() is the function to go with. You'll need a file that follows the [layout](https://pastebin.com/eKCqX75T) of the files inside your _TeaseAI-Java/Images/System/URL Files_ folder. Best way to go is register your url in the gui, wait for it to finish and then copy its file to a location inside your personality. Why would you want this? Well if you for example don't want the user to download a url full of sepcific pictures just find a tumblr blog that has these pictures, register it in your settings ui, copy the file and then just load it in your personality and show pictures from that blog like it was a categorized url or tease url. You can even point to a selection of files and let the computer choose one at random. So you could allow your users to copy all url files that they want to add to a specific folder for example _Personalities/Your Personality/URL Files/Trees_ and then you could select a random file from that folder everytime you want to show a picture. This would even allow your users to customize the pictures shown for a "custom" case/category. This method would also be they way to go if you wish to add custom categories to the system. You'd provide an url or urls and the user could extent this collection.
+
+Example:
+```
+//Select a random file inside the Trees folder
+const someTreeURL = createMediaURL("Personalities/Your Personality/URL Files/Trees/*.txt");
+showImage(someTreeURL, 10);
+
+//Or a specific file
+const specificURL = createMediaURL("Personalities/Your Personality/URL Files/damn-she-is-hot.tumblr.com.txt");
+showImage(specificURL, 10);
 ```
