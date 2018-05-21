@@ -193,3 +193,27 @@ showImage(someTreeURL, 10);
 const specificURL = createMediaURL("Personalities/Your Personality/URL Files/damn-she-is-hot.tumblr.com.txt");
 showImage(specificURL, 10);
 ```
+
+***
+
+### How to show pictures from a custom url?
+
+Example:
+```
+//Load a custom url media file
+const sexyGirlURL = createMediaURL("URLs/sexygirlsandporn.tumblr.com.txt");
+lockImages();
+//Show a random image from that file
+showImage(sexyGirlURL);
+//Store the url of the image currently shown
+const url = getCurrentImageURL();
+//Print the url 
+sendMessage("Current url being shown is: " + url);
+//Wait 5 seconds
+sleep(5);
+//Show another random image for 5 seconds
+showImage(sexyGirlURL, 5);
+//Show the previous image using the url for 5 seconds again
+showImage(url, 5);
+unlockImages();
+```
