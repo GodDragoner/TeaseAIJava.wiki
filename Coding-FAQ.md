@@ -196,7 +196,7 @@ showImage(specificURL, 10);
 
 ***
 
-### How to show pictures from a custom url?
+### How to show a previous picture again afterwards?
 
 Example:
 ```
@@ -216,4 +216,15 @@ showImage(sexyGirlURL, 5);
 //Show the previous image using the url for 5 seconds again
 showImage(url, 5);
 unlockImages();
+```
+
+Different approach using files instead of urls:
+```
+lockImages();
+//Show a random image from the boobs category
+const image = showCategoryImage("BOOBS");
+sendMessage("Current path to image: " + image.getPath());
+//....
+//Show the stored image for 5 seconds again
+showImage(image, 5);
 ```
