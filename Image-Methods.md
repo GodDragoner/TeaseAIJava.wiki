@@ -112,6 +112,42 @@ showImage(sexyGirlURL, 10);
 
 ***
 
+### getCurrentImageURL()
+Returns the web url of the image that was latest loaded from an url for example when using showImage("http://") or when using a media url file/showTeaseImage().
+
+
+**Example:**
+
+```
+//Load a custom url media file
+const sexyGirlURL = createMediaURL("URLs/sexygirlsandporn.tumblr.com.txt");
+lockImages();
+//Show a random image from that file
+showImage(sexyGirlURL);
+//Store the url of the image currently shown
+const url = getCurrentImageURL();
+//Print the url 
+sendMessage("Current url being shown is: " + url);
+//....
+//Show the stored image using the url for 5 seconds again
+showImage(url, 5);
+```
+
+Different approach using files instead of urls:
+```
+//Load a custom url media file
+const sexyGirlURL = createMediaURL("URLs/sexygirlsandporn.tumblr.com.txt");
+lockImages();
+//Show a random image from that file
+const image = showImage(sexyGirlURL);
+sendMessage("Current path to image: " + image.getPath());
+//....
+//Show the stored image for 5 seconds again
+showImage(image, 5);
+```
+
+***
+
 ### lockImages()
 Prevents the domme from changing the current image when she is talking. (Usually the domme changes the shown picture everytime she sends a message to a picture that is selected from her active set)
 
