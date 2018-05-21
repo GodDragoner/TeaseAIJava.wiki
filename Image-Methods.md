@@ -133,19 +133,6 @@ sendMessage("Current url being shown is: " + url);
 showImage(url, 5);
 ```
 
-Different approach using files instead of urls:
-```
-//Load a custom url media file
-const sexyGirlURL = createMediaURL("URLs/sexygirlsandporn.tumblr.com.txt");
-lockImages();
-//Show a random image from that file
-const image = showImage(sexyGirlURL);
-sendMessage("Current path to image: " + image.getPath());
-//....
-//Show the stored image for 5 seconds again
-showImage(image, 5);
-```
-
 ***
 
 ### lockImages()
