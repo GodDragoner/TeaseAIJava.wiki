@@ -4,9 +4,15 @@ To make your personality work you'll need 2 files. First of all a personality.pr
 ```
 version=1.0
 name=Default Personality
+updateDownloadZipLink=null
+personalityPropertiesLink=null
 ```
 
 Both version and name should be self explanatory.
+
+The _personalityPropertiesLink_ is required if you want to enable auto-update support for your personality. You'll need to assign a link to it that points at a raw version of your newest personality.properties file. For example: [https://raw.githubusercontent.com/skier233/Mischevious/master/personality.properties]
+NOTE: It must be the raw version of the file, there must be no other html stuff on the website.
+The _updateDownloadZipLink_ option is required for auto-updating too. It is the link that determines what zip file it will download when it finds a newer version. The link is taken from the link that you are pointing the program at with _personalityPropertiesLink_ which means the local link in the local properties file is irrelevant. Example for such a link: [https://github.com/skier233/Mischevious/archive/master.zip]
 
 The second file you'll need is the main.js file. This file is the file that is started/executed whenever your personality is started inside the program. You can put whatever code you want into this file. You can just start a session directly in the file, you can start running other startup scripts or whatever you'd like to do whenever the personality is started.
 
