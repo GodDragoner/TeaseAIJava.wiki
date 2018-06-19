@@ -25,7 +25,7 @@ new MyRunnable().runTimer(2000, 1000);
 new MyRunnable().runLater(1000);
 ```
 
-Different example:
+Example with cancel:
 ```
 var TeaseRunnable = Java.type("me.goddragon.teaseai.api.runnable.TeaseRunnable");
 var runs = 0;
