@@ -4,8 +4,6 @@ To make your personality work you'll need 2 files. First of all a personality.pr
 ```
 version=1.0
 name=Default Personality
-updateDownloadZipLink=null
-personalityPropertiesLink=null
 ```
 
 Both version and name should be self explanatory.
