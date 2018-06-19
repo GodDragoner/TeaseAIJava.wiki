@@ -51,3 +51,6 @@ runnable.runTimer(0, 1000);
 //And somewhere else you can also do this:
 runnable.cancel();
 ```
+
+### Precision
+How precise are the runnables when it comes to the timing? Well it heavily depends on the code that is running. The more inputs you use the more unprecise they will get. Why? Because while waiting for a sub message it can't check for runnables or anything else. However normally they are pretty precise and only tend to be 0 - 50 millis to late. But make sure to have a backup check if you really want a precise timing (for example compare unix timestamp at start to current timestamp).
