@@ -1,5 +1,20 @@
 ## Misc
 
+### openLinkInBrowser(String url)
+Opens a link in the user's browser.
+
+**Parameters:**
+
+_url_ - The url you want to open
+
+**Example:**
+```
+    sendMessage("Look at this video on ...");
+    openLinkInBrowser("http://website.com/....");
+```
+
+***
+
 ### sleep(int seconds)
 Sleeps the thread for the given duration (basically waits for the given amount of time before continuing with the code).
 
