@@ -35,6 +35,8 @@ Check [this](https://github.com/GodDragoner/TeaseAIJava/wiki/Getting-started-cre
 
 [Auto Update](https://github.com/GodDragoner/TeaseAIJava/wiki/Auto-Update)
 
+[Load- and unload.js](https://github.com/GodDragoner/TeaseAIJava/wiki/Load--and-Unload.js)
+
 ## Coding FAQ: 
 [https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ](https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ)
 
