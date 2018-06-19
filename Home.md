@@ -33,6 +33,8 @@ Check [this](https://github.com/GodDragoner/TeaseAIJava/wiki/Getting-started-cre
 
 [Runnables](https://github.com/GodDragoner/TeaseAIJava/wiki/Runnables)
 
+[Auto Update](https://github.com/GodDragoner/TeaseAIJava/wiki/Auto-Update)
+
 ## Coding FAQ: 
 [https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ](https://github.com/GodDragoner/TeaseAIJava/wiki/Coding-FAQ)
 
