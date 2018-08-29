@@ -12,8 +12,8 @@ showPicture, displayImage, displayPicture
 **Example:**
 
 ```
-showImage("Images/SomeImages/leaf.jpg", 5);
-showImage("https://i.imgur.com/JWVxVoY.jpg", 5);
+showImage("Images/SomeImages/leaf.jpg");
+showImage("https://i.imgur.com/JWVxVoY.jpg");
 ```
 
 ***
