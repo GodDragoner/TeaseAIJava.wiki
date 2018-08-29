@@ -12,8 +12,8 @@ showVideo, displayVideo
 **Example:**
 
 ```
-playVideo("Videos/SomeVideos/talkingDog.mp4", true);
-playVideo("http://techslides.com/demos/sample-videos/small.mp4", true);
+playVideo("Videos/SomeVideos/talkingDog.mp4");
+playVideo("http://techslides.com/demos/sample-videos/small.mp4");
 ```
 
 ***
