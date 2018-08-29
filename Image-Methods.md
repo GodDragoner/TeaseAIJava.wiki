@@ -1,5 +1,5 @@
 
-### showImage(String path)
+### showImage(String path/url)
 Shows an image file that matches the given path.
 
 **Parameters:**
@@ -11,11 +11,14 @@ showPicture, displayImage, displayPicture
 
 **Example:**
 
-`showImage("Images/SomeImages/leaf.jpg");`
+```
+showImage("Images/SomeImages/leaf.jpg", 5);
+showImage("https://i.imgur.com/JWVxVoY.jpg", 5);
+```
 
 ***
 
-### showImage(String path, int secondsToWait)
+### showImage(String path/url, int secondsToWait)
 Shows an image file that matches the given path and waits for x seconds.
 
 **Parameters:**
@@ -29,7 +32,10 @@ showPicture, displayImage, displayPicture
 
 **Example:**
 
-`showImage("Images/SomeImages/leaf.jpg", 5);`
+```
+showImage("Images/SomeImages/leaf.jpg", 5);
+showImage("https://i.imgur.com/JWVxVoY.jpg", 5);
+```
 
 ***
 
