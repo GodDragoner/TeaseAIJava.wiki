@@ -1,5 +1,5 @@
 
-### playVideo(String path)
+### playVideo(String path/url)
 Plays a video file that matches the given path.
 
 **Parameters:**
@@ -11,12 +11,14 @@ showVideo, displayVideo
 
 **Example:**
 
-`playVideo("Videos/SomeVideos/talkingDog.mp4");`
-
+```
+playVideo("Videos/SomeVideos/talkingDog.mp4", true);
+playVideo("http://techslides.com/demos/sample-videos/small.mp4", true);
+```
 
 ***
 
-### playVideo(String path, boolean wait)
+### playVideo(String path/url, boolean wait)
 Plays a video file that matches the given path and if wait is true waits for the video file to end before continuing.
 
 **Parameters:**
@@ -30,7 +32,10 @@ showVideo, displayVideo
 
 **Example:**
 
-`playVideo("Videos/SomeVideos/talkingDog.mp4", true);`
+```
+playVideo("Videos/SomeVideos/talkingDog.mp4", true);
+playVideo("http://techslides.com/demos/sample-videos/small.mp4", true);
+```
 
 ***
 
