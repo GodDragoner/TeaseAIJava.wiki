@@ -1,0 +1,49 @@
+So you might want to convert files and whole personalities from Tease AI to Tease AI Java or just want to get started and understand how stuff works in Tease AI Java compared to the original Tease AI. Then this is the place to visit.
+
+## Setting/Creating flags
+TAI:   
+`@SetFlag(AV_Pins)`   
+TAJ:   
+`setVar('AV_Pins', true);`   
+
+## Setting/Creating temp flags
+TAI:   
+`@TempFlag(AV_Pins)`   
+TAJ:   
+`setTempVar('AV_Pins', true);`   
+
+## Setting/Creating Variables
+TAI:   
+`@SetVar[AV_GameGo]=[0]`   
+TAJ:   
+`setVar('AV_GameGo', 0);`   
+
+## Setting temp variables
+TAI:   
+`NONE`     
+TAJ:   
+`setTempVar('AV_GameGo', 0);`   
+
+## Deleting/Removing Variables/Flags
+TAI:   
+`@DeleteFlag(SissyMode)`   
+`NONE`   
+TAJ:   
+`delVar('SissyMode');`  
+`delVar('AV_GameGo');`   
+
+## Getting Variables
+TAI:   
+`NONE`   
+TAJ:   
+`getVar('AV_GameGo');`   
+
+
+## Changing Variables
+TAI:   
+`@ChangeVar[AV_GameGo]=[AV_GameGo]+[1]`   
+TAJ:   
+`setVar('AV_GameGo', getVar('AV_GameGo') + 1);`   
+You could also use `setVar('AV_GameGo', getVar('AV_GameGo', 0) + 1);` to make sure the default value for AV_GameGo is 0 (and then incremented by 1) if it does not exist
+
+
