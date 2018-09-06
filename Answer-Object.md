@@ -78,3 +78,33 @@ while (true) {
 }
 sendMessage("Okay, let's move on");
 ```
+
+Accept custom integer input:
+```
+    sendMessage("Which personality do you choose...");
+    answer = sendInput("1, 2 or 3?");
+
+    while (true) {
+        if (answer.isInteger()) {
+            const id = answer.getInt();
+            if (id > 3) {
+                sendMessage("You can't choose a number higher than 3. 1, 2 or 3?");
+                answer.loop();
+            } else {
+                setVar("personalityStrictness", id - 1);
+                break;
+            }
+        } else {
+            sendMessage("1, 2 or 3?");
+            answer.loop();
+        }
+    }
+```
+
+Accept custom string input (simplified - just use getAnswer in general if you want to get the full string the user replied):
+```
+sendMessage("So tell me the full name of the first person", false);
+setVar('blackmailName1', createInput().getAnswer());
+sendMessage("Good, and now their phone number...", false);
+setVar('blackmailPhone1', createInput().getAnswer());
+```
