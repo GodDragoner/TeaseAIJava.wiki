@@ -93,7 +93,7 @@ if(!isVar('Happy') || !getVar('Happy')) {
 ```
 2:   
 ```
-@@If[DenialLevelNr]=[15]Then(Level15)
+@If[DenialLevelNr]=[15]Then(Level15)
 @NullResponse @ChangeVar[BadDays]=[BadDays]+[1] @SetFlag(Day1Bad)
 (Level15)
 @NullResponse @SetFlag(AllHardCDone)  
@@ -120,8 +120,34 @@ setVar('AllHardCDone', true);
 ```  
 
 ## Goto and more
-In this case you will start to notice that this might seem a little odd and that's because goto statements don't exist in TAJ because it relies on javascript where line jumping is not possible like this. You will always need to call a function to skip lines or have some sort of if block. However any goto can be convereted to much better code anyway. Let's take this for an example:   
-TAI: https://hastebin.com/fujedaqofu.rb   
-TAJ: https://hastebin.com/kunevudote.js   
+In this case you will start to notice that this might seem a little odd and that's because goto statements don't exist in TAJ because it relies on javascript where line jumping is not possible like this. You will always need to call a function to skip lines or have some sort of if block. So if you want to do it simple you can just replace gotos with dedicated functions quite easily:   
+**(TAI)**   
+``` 
+@NullResponse @Flag(hello) @Goto(test)
+@NullResponse @ChangeVar[BadDays]=[BadDays]+[1] @SetFlag(Day1Bad)
+@NullResponse @Goto(test2)
+(test)
+@NullResponse @SetFlag(AllHardCDone)  
+(test2)
+```  
+**(TAJ)**    
+``` 
+if(isVar('flag') && getVar('flag')) {
+   test();
+} else {
+   setVar('BadDays', getVar('BadDays', 0) + 1);
+   setVar('Day1Bad', true);
+   test2();
+}
 
-I know this might look complicated but I tried to do it as advanced as possible. In normal cases you could always just convert the code 1 by 1 and using function calls instead of gotos. There are also many occassions where functions are not needed to replace gotos and instead you can just use if statements to skip a specific segment (CheckFlag or something along those lines.
+function test() { 
+   setVar('AllHardCDone', true);
+   test2();
+}
+
+function test2() { 
+   //More code
+}
+``` 
+
+There are also many occassions where functions are not needed to replace gotos and instead you can just use if statements to skip a specific segment (CheckFlag or something along those lines) as already shown above in the if and checkflag segment.
