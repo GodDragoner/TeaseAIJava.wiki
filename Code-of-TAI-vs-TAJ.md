@@ -120,7 +120,7 @@ setVar('AllHardCDone', true);
 ```  
 
 ## Goto and more
-In this case you will start to notice that this might seem a little odd and that's because goto statements don't exist in TAJ because it relies on javascript where line jumping is not possible like this. You will always need to call a function to skip lines or have some sort of if block. However any goto can be convereted to much better code anyway. Let's take this for an example:
+In this case you will start to notice that this might seem a little odd and that's because goto statements don't exist in TAJ because it relies on javascript where line jumping is not possible like this. You will always need to call a function to skip lines or have some sort of if block. However any goto can be convereted to much better code anyway. Let's take this for an example:   
 TAI: https://hastebin.com/fujedaqofu.rb   
 TAJ: https://hastebin.com/kunevudote.js   
 
