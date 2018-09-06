@@ -127,6 +127,12 @@ if(getVar('KitchenVacuum').addDay(7).hasPassed()) {
 ## Responses
 **(TAJ)** https://github.com/GodDragoner/TeaseAIJava/wiki/Responses  
 
+## CallReturn/Run
+`@CallReturn(CR\End\Farewell.txt)` **(TAI)** <===> **(TAJ)** `run('CR/End/Farewell.js');`  
+
+## End
+`@End` **(TAI)** <===> **(TAJ)** Files automatically end when there is nothing more to execute  
+
 ## Random 
 `@Wait(#Random(2,7))` **(TAI)** <===> **(TAJ)** `sleep(randomInteger(2, 7));`  
 
