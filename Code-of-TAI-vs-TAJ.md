@@ -80,7 +80,46 @@ if(!isVar('Happy') || !getVar('Happy')) {
    setVar('BadDays', getVar('BadDays', 0) + 1);
    setVar('Day1Bad', true);
 } 
-```  
+```
+
+## Chance
+**(TAI)**   
+
+`@NullResponse @Chance70(Ask) @Goto(End)`   
+ 
+**(TAJ)**   
+``` 
+if(randomInteger(1, 100) <= 70) {
+   //Call end method or do whatever you want to replace the @Goto(End)
+   end();
+} 
+```   
+
+## Answers/User input
+**(TAI)**   
+``` 
+@RT(Are you set at a too low or too high level?,Is your current level too high or too low) #DT
+[low]Well then! #DT @Goto(BumpUp)
+[high]Oh! #DT @Goto(BumpDown)
+```    
+ 
+**(TAJ)**   
+https://github.com/GodDragoner/TeaseAIJava/wiki/Answer-Object
+
+## Date difference
+**(TAI)**   
+
+`@NullResponse @Variable[#DateDifference(KitchenVacuum, Days)]>=[7] @Goto(CleanKitchen)`   
+ 
+**(TAJ)**   
+``` 
+if(getVar('KitchenVacuum').addDay(7).hasPassed()) {
+   //Do stuff here that has to do with CleanKitchen or call a function
+} 
+```    
+
+## Random 
+`@Wait(#Random(2,7))` **(TAI)** <===> **(TAJ)** `sleep(randomInteger(2, 7));`  
 
 ## If
 **(TAI)**   
@@ -119,7 +158,7 @@ if(getVar('DenialLevelNr', 0) != 15) {
 setVar('AllHardCDone', true);
 ```  
 
-## Goto and more
+## Goto
 In this case you will start to notice that this might seem a little odd and that's because goto statements don't exist in TAJ because it relies on javascript where line jumping is not possible like this. You will always need to call a function to skip lines or have some sort of if block. So if you want to do it simple you can just replace gotos with dedicated functions quite easily:   
 **(TAI)**   
 ``` 
