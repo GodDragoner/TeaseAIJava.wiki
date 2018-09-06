@@ -95,6 +95,9 @@ if(randomInteger(1, 100) <= 70) {
 } 
 ```   
 
+## Random Answer   
+`@RT(But...,But its not that easy...)` **(TAI)** <===> **(TAJ)** `selectRandom('But...', 'But its not that easy...');`  
+
 ## Answers/User input
 **(TAI)**   
 ``` 
@@ -117,6 +120,12 @@ if(getVar('KitchenVacuum').addDay(7).hasPassed()) {
    //Do stuff here that has to do with CleanKitchen or call a function
 } 
 ```    
+
+## Vocabularies
+`#SlaveName` **(TAI)** <===> **(TAJ)** https://github.com/GodDragoner/TeaseAIJava/wiki/Vocabulary   
+
+## Responses
+**(TAJ)** https://github.com/GodDragoner/TeaseAIJava/wiki/Responses  
 
 ## Random 
 `@Wait(#Random(2,7))` **(TAI)** <===> **(TAJ)** `sleep(randomInteger(2, 7));`  
