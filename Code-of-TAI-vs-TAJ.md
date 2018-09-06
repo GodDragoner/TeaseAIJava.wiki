@@ -41,11 +41,13 @@ You could also use `setVar('AV_GameGo', getVar('AV_GameGo', 0) + 1);` to make su
  
 **(TAJ)**   
 ``` 
-if(getVar('Annoyed') || getVar('VAnnoyed')) {
+if(isVar('Annoyed') && getVar('Annoyed') || isVar('VAnnoyed') && getVar('VAnnoyed')) {
    setVar('BadDays', getVar('BadDays', 0) + 1);
    setVar('Day1Bad', true);
 } 
 ```  
+Why the _isVar_ in front of it? Because _isVar_ checks if the var actually exists. If it does not exist (was never set or deleted) _getVar('flag')_ will return null and throw an error however we can also set the flag to false in that case it exists but _getVar('Flag')_ will return false.
+
 
 ## Check flag with goto
 **(TAI)**   
@@ -58,7 +60,7 @@ if(getVar('Annoyed') || getVar('VAnnoyed')) {
 
 **(TAJ)**   
 ``` 
-if(!getVar('ChallengeGiven')) {
+if(!isVar('ChallengeGiven') || !getVar('ChallengeGiven')) {
    setVar('ChallengeGiven', true);
    setVar('BadDays', getVar('BadDays', 0) + 1);
    setVar('Day1Bad', true);
@@ -66,3 +68,60 @@ if(!getVar('ChallengeGiven')) {
 
 setVar('AllHardCDone', true);
 ```  
+
+## Not flag
+**(TAI)**   
+
+`@NotFlag(Happy) @NullResponse @ChangeVar[BadDays]=[BadDays]+[1] @SetFlag(Day1Bad)`   
+ 
+**(TAJ)**   
+``` 
+if(!isVar('Happy') || !getVar('Happy')) {
+   setVar('BadDays', getVar('BadDays', 0) + 1);
+   setVar('Day1Bad', true);
+} 
+```  
+
+## If
+**(TAI)**   
+1:   
+```
+@If[UpdateDenialLevel]>[TimeToUpdate]Then(Update) 
+@NullResponse @ChangeVar[BadDays]=[BadDays]+[1] @SetFlag(Day1Bad)
+(Update)
+@NullResponse @SetFlag(AllHardCDone)  
+```
+2:   
+```
+@@If[DenialLevelNr]=[15]Then(Level15)
+@NullResponse @ChangeVar[BadDays]=[BadDays]+[1] @SetFlag(Day1Bad)
+(Level15)
+@NullResponse @SetFlag(AllHardCDone)  
+```
+ 
+**(TAJ)**   
+1:   
+``` 
+if(getVar('UpdateDenialLevel', 0) <= getVar('TimeToUpdate', 0)) {
+   setVar('BadDays', getVar('BadDays', 0) + 1);
+   setVar('Day1Bad', true);
+}
+ 
+setVar('AllHardCDone', true);
+```  
+2:   
+``` 
+if(getVar('DenialLevelNr', 0) != 15) {
+   setVar('BadDays', getVar('BadDays', 0) + 1);
+   setVar('Day1Bad', true);
+}
+ 
+setVar('AllHardCDone', true);
+```  
+
+## Goto and more
+In this case you will start to notice that this might seem a little odd and that's because goto statements don't exist in TAJ because it relies on javascript where line jumping is not possible like this. You will always need to call a function to skip lines or have some sort of if block. However any goto can be convereted to much better code anyway. Let's take this for an example:
+TAI: https://hastebin.com/fujedaqofu.rb   
+TAJ: https://hastebin.com/kunevudote.js   
+
+I know this might look complicated but I tried to do it as advanced as possible. In normal cases you could always just convert the code 1 by 1 and using function calls instead of gotos. There are also many occassions where functions are not needed to replace gotos and instead you can just use if statements to skip a specific segment (CheckFlag or something along those lines.
