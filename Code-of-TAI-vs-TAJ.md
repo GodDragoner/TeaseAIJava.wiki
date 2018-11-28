@@ -90,9 +90,12 @@ if(!isVar('Happy') || !getVar('Happy')) {
 **(TAJ)**   
 ``` 
 if(randomInteger(1, 100) <= 70) {
+   //Call ask method or do whatever you want to replace the @Chance70(Ask)
+   ask();
+} else {
    //Call end method or do whatever you want to replace the @Goto(End)
    end();
-} 
+}
 ```   
 
 ## Random Answer   
