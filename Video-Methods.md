@@ -55,21 +55,21 @@ playCategoryVideo, displayCategoryVideo
 
 ***
 
-### showCategoryVideo(String type, int secondsToWait)
-Plays a video file of a certain type and waits for x seconds.
+### showCategoryVideo(String type, boolean wait)
+Plays a video file of a certain type and waits for video to finish if wait is true.
 
 **Parameters:**
 
 _type_ - The [type](https://github.com/GodDragoner/TeaseAIJava/wiki/Media-Types) you want the video to belong to 
 
-_secondsToWait_ - The amount of seconds you want to wait before continuing
+_wait_ - Whether the script should wait for the video to finish or not before continuing.
 
 **Alias:**
 playCategoryVideo, displayCategoryVideo
 
 **Example:**
 
-`showCategoryVideo("BLOWJOB", 5);`
+`showCategoryVideo("BLOWJOB", true);`
 
 ***
 
