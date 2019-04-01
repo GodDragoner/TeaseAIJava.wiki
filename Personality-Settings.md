@@ -15,7 +15,7 @@ addSettingsPanel("Debug Settings");`
 These settings panels are ways to organize settings into different tabs. This is especially useful for personalities with lots of variables so that a user doesn't have to scroll down through a long list of options on one page.
 
 Here is an example of how the settings panels defined above will look:
-![(https://gyazo.com/9315b8d79a554de20d1ec52b2c970e10)]
+![Screenshot](https://gyazo.com/9315b8d79a554de20d1ec52b2c970e10)
 
 Once several settings panels have been created, next gui options will need to be created. This can be done on a file by file basis. Here is an example from Mischevious:
 
