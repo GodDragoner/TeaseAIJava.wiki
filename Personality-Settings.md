@@ -20,6 +20,7 @@ Here is an example of how the settings panels defined above will look:
 Once several settings panels have been created, next gui options will need to be created. This can be done on a file by file basis. Here is an example from Mischevious:
 
 programstart.js:
+
 `addSettingsPanel("Personality Settings");
 addSettingsPanel("Stroking Settings");
 addSettingsPanel("Debug Settings");
@@ -29,6 +30,7 @@ run("personalityutils.js");
 setUpGUI();`
 
 First, setUpChat which is a function inside chatutils.js is called:
+
 `function setUpChat()
 {
     if (getVar("debug", null) == null) {
