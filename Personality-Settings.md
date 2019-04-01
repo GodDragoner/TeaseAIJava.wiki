@@ -8,6 +8,7 @@ Creating custom settings menus for personalities is easy. Here are some examples
 
 To get started, create a new file in the root of the personality called programstart.js. This is file will get executed when Tease AI Java loads.
 In this file, create however many settings panels you desire like so:
+
 `addSettingsPanel("Personality Settings");
 addSettingsPanel("Stroking Settings");
 addSettingsPanel("Debug Settings");`
