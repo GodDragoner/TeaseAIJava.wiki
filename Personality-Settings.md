@@ -59,7 +59,7 @@ First, setUpChat which is a function inside chatutils.js is called:
 }`
 
 Note that registerVariable is called before adding the checkbox. regiserVariable works the same as before and make sure to register any variables that will go into a settings panel. Then, the method addCheckBox(settingsPanelName, variableName) is called. The first argument of this function takes the name of the settings panel as was defined in the programstart.js file. The second argument is the name of the variable. The code above will generate to clickable check-boxes as seen here:
-![](https://gyazo.com/6c6ae36099fcbc03c61e9c25d17ce8ea)
+![ScreenShot](https://gyazo.com/6c6ae36099fcbc03c61e9c25d17ce8ea)
 It's important to note that the description defined in registerVariable is visible by hovering over the variable name in the settings panel.
 
 There are several other types of gui components as well that can be added to the settings panel just like the checkbox:
