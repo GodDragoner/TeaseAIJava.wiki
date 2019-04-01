@@ -29,7 +29,7 @@ setUpChat();
 run("personalityutils.js");
 setUpGUI();`
 
-First, setUpChat which is a function inside chatutils.js is called:
+First, setUpChat, which is a function inside chatutils.js, is called:
 
 `function setUpChat()
 {
