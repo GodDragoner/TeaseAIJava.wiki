@@ -235,3 +235,71 @@ sendMessage("Current path to image: " + image.getPath());
 //Show the stored image for 5 seconds again
 showImage(image, 5);
 ```
+
+
+### How do I jump into a video or end the video early?
+Basically you can call the playVideo function with a boolean as a second parameter after the location of your file. By default the code will continue. If you want to wait you need to set the boolean to true so that it will only return to your code once the player stopped playing. However what if you want to jump into the video or want it to end after a certain time? Well you'll need to handle this inside you code like this:
+
+End player after certain time:
+```
+const player = playVideo("https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_10mb.mp4");
+//We need to wait for the player to ready up and start playing before continuing
+while(!player.getStatus().equals(javafx.scene.media.MediaPlayer.Status.PLAYING)) {
+    wait(100, 'MILLISECONDS');
+}
+
+let startDate = setDate().getTimeInMillis();
+//Max duration in second for the video to play
+let maxSecondsToWatch = 9999;
+
+while(player.getStatus().equals(javafx.scene.media.MediaPlayer.Status.PLAYING) && (setDate().getTimeInMillis() - startDate) < maxSecondsToWatch*1000) {
+    //We are waiting for it to finish in intervals fo 1/10 of a second
+    wait(100, 'MILLISECONDS');
+}
+
+player.stop();
+sendMessage('Finished playing');
+```
+
+If you want to jump into the video
+```
+const player = playVideo("https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_10mb.mp4");
+//We need to wait for the player to ready up and start playing before continuing
+while(!player.getStatus().equals(javafx.scene.media.MediaPlayer.Status.PLAYING)) {
+    wait(100, 'MILLISECONDS');
+}
+
+//percantage of the video we want to jump to
+let percentageToJumpTo = 50;
+let jumpSeconds = player.getStopTime().multiply(percentageToJumpTo/100).toSeconds();
+sendMessage('Jumping to ' + jumpSeconds);
+player.seek(new javafx.util.Duration(1000*jumpSeconds));
+//The code will now continue so if you want to wait here you will have to use the code I provided below which does both
+```
+
+Both
+```
+const player = playVideo("https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_10mb.mp4");
+while(!player.getStatus().equals(javafx.scene.media.MediaPlayer.Status.PLAYING)) {
+    wait(100, 'MILLISECONDS');
+    sendMessage('waiting to startup');
+}
+
+//percantage of the video we want to jump to
+let percentageToJumpTo = 50;
+let jumpSeconds = player.getStopTime().multiply(percentageToJumpTo/100).toSeconds();
+sendMessage('Jumping to ' + jumpSeconds);
+player.seek(new javafx.util.Duration(1000*jumpSeconds));
+
+let startDate = setDate().getTimeInMillis();
+//Max duration in second for the video to play
+let maxSecondsToWatch = 9999;
+
+while(player.getStatus().equals(javafx.scene.media.MediaPlayer.Status.PLAYING) && (setDate().getTimeInMillis() - startDate) < maxSecondsToWatch*1000) {
+    //We are waiting for it to finish in intervals fo 1/10 of a second
+    wait(100, 'MILLISECONDS');
+}
+
+player.stop();
+sendMessage('Finished playing');
+```
